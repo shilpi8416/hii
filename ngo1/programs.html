@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Programs · HopeBridge Foundation</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    .program-header {
+      background: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .program-header h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .program-card {
+      border: none;
+      border-radius: 16px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .program-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .program-icon {
+      font-size: 3rem;
+      color: #007bff;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">HopeBridge <span class="text-primary">Foundation</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="programs.html">Programs</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div class="program-header">
+  <h1>Our Key Programs</h1>
+  <p class="lead">Driving positive change through focused initiatives</p>
+</div>
+
+<!-- Program Section -->
+<div class="container py-5">
+  <div class="row g-4">
+    
+    <div class="col-md-6 col-lg-4">
+      <div class="card program-card h-100 text-center p-4">
+        <div class="program-icon mb-3"><i class="bi bi-book-half"></i></div>
+        <h4 class="fw-bold">Education for All</h4>
+        <p class="text-muted">Providing free classes, books, and digital learning to underprivileged children so they can dream big.</p>
+        <a href="donate.html" class="btn btn-outline-primary">Support Education</a>
+      </div>
+    </div>
+    
+    <div class="col-md-6 col-lg-4">
+      <div class="card program-card h-100 text-center p-4">
+        <div class="program-icon mb-3"><i class="bi bi-heart-pulse"></i></div>
+        <h4 class="fw-bold">Healthcare Camps</h4>
+        <p class="text-muted">Organizing free medical checkups, blood donation drives, and awareness sessions to ensure community well-being.</p>
+        <a href="donate.html" class="btn btn-outline-primary">Fund Healthcare</a>
+      </div>
+    </div>
+    
+    <div class="col-md-6 col-lg-4">
+      <div class="card program-card h-100 text-center p-4">
+        <div class="program-icon mb-3"><i class="bi bi-basket3"></i></div>
+        <h4 class="fw-bold">Food & Nutrition</h4>
+        <p class="text-muted">Delivering daily meals and nutrition packs to homeless families and malnourished children.</p>
+        <a href="donate.html" class="btn btn-outline-primary">Donate Food</a>
+      </div>
+    </div>
+    
+    <div class="col-md-6 col-lg-4">
+      <div class="card program-card h-100 text-center p-4">
+        <div class="program-icon mb-3"><i class="bi bi-droplet-half"></i></div>
+        <h4 class="fw-bold">Clean Water Access</h4>
+        <p class="text-muted">Setting up safe drinking water facilities in villages and urban slums to fight water-borne diseases.</p>
+        <a href="donate.html" class="btn btn-outline-primary">Give Clean Water</a>
+      </div>
+    </div>
+    
+    <div class="col-md-6 col-lg-4">
+      <div class="card program-card h-100 text-center p-4">
+        <div class="program-icon mb-3"><i class="bi bi-tree"></i></div>
+        <h4 class="fw-bold">Environment Care</h4>
+        <p class="text-muted">Tree plantation drives, waste management campaigns, and awareness workshops for a greener tomorrow.</p>
+        <a href="donate.html" class="btn btn-outline-primary">Plant a Tree</a>
+      </div>
+    </div>
+    
+    <div class="col-md-6 col-lg-4">
+      <div class="card program-card h-100 text-center p-4">
+        <div class="program-icon mb-3"><i class="bi bi-people-fill"></i></div>
+        <h4 class="fw-bold">Women Empowerment</h4>
+        <p class="text-muted">Skill training, self-help groups, and microfinance support to uplift women in rural and urban areas.</p>
+        <a href="donate.html" class="btn btn-outline-primary">Empower Women</a>
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="py-4 bg-dark text-light text-center">
+  <p class="mb-0">© 2025 HopeBridge Foundation. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

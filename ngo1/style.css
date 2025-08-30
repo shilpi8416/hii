@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+  position: relative;
+}
+
+.hero .content {
+  max-width: 700px;
+}
+
+footer {
+  margin-top: 40px;
+}
